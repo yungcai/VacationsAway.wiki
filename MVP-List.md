@@ -1,4 +1,3 @@
-# MVP List
 
 VacationsAway is a clone of AirBnb, the popular website which allows users to be able to rent our their homes as well as allow guests to book stays.
 
