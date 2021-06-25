@@ -21,7 +21,7 @@ VacationsAway is a clone of AirBnb, the popular website which allows users to be
 
 ## 5) Search Reservations
 
-* Users will be able to search for reservations by location and filter by price
+* Users will be able to search for reservations and filter by location or price
 
 ## 6) User Profile
 
