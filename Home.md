@@ -19,7 +19,7 @@ VacationsAway is a clone of AirBnb, the popular website which allows users to be
 * Users will be able to rate their guests
 * Guests will be able to rate their stays
 
-## 5) Search Bookings
+## 5) Search Rservations
 
 * Users will be able to search for reservations by location and filter by price
 
