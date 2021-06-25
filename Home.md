@@ -9,9 +9,9 @@ VacationsAway is a clone of AirBnb, the popular website which allows users to be
 * Users will be able to login and logout
 * Users will be able to navigate the site through demo login
 
-## 3) Bookings
+## 3) Reservations
 
-* Logged in guests will be able to book a stay
+* Logged in guests will be able to reserve a stay
 * Logged in users will be able to rent out their property
 
 ## 4) Ratings
