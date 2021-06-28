@@ -1,6 +1,6 @@
 ## 1) Hosting on Heroku (0.5 days)
 
-## 2) User authentication 1.5 days)
+## 2) User authentication (1.5 days)
 
 * Users will be able to login and logout
 * Users will be able to navigate the site through demo login
