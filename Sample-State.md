@@ -18,24 +18,6 @@
             }
         },
 
-        profile: {
-            1: {
-                user_id: 25,
-                starRating: 4.5,
-                intro: ''
-            },
-            2: {
-                user_id: 66,
-                starRating: 5.0,
-                intro: ''
-            },
-            3: {
-                user_id: 75,
-                starRating: 4.2,
-                intro: ''
-            }
-        },
-
         stays: {
             4: {
                 user_id: 25,
