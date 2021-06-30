@@ -10,17 +10,6 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## User Profile 
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | primary_key                    |
-| user_id     | integer   | not null, indexed, foreign_key |
-| intro       | text      |                                |
-| star_rating | integer   |                                |
-| reviews     | text      |                                |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
 
 ## Stays
 
@@ -45,7 +34,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## Ratings
+## Reviews
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
