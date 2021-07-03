@@ -1,4 +1,4 @@
-### VacationsAway, a clone of AirBnB allows guests to rent out their homes and well as book other homes for a stay.
+VacationsAway, a clone of AirBnB allows guests to rent out their homes and well as book other homes for a stay.
 
 
 ## 1) Hosting on Heroku (0.5 days)
