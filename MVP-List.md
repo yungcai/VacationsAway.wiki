@@ -8,7 +8,7 @@ VacationsAway, a clone of AirBnB allows guests to rent out their homes and well 
 * Users will be able to login and logout
 * Users will be able to navigate the site through demo login
 
-## 3) Reservations (2 days)
+## 3) Reservations/Stays (2 days)
 
 * Logged in guests will be able to reserve a stay
 * Logged in users will be able to rent out their property
